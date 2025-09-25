@@ -1,1 +1,0 @@
-Place your raw data files here (e.g. nigeria_cities_weather_data.csv). Not included for privacy/size reasons.
